@@ -16,7 +16,7 @@
         <!--Test-->
         <junit.version>4.12</junit.version>
         <feign.version>8.18.0</feign.version>
-        <log4j-slf4j-impl.version>2.1</log4j-slf4j-impl.version>
+        <log4j-slf4j-impl.version>2.25.4</log4j-slf4j-impl.version>
     </properties>
 
     <dependencies>
